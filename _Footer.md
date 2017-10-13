@@ -1,3 +1,3 @@
-Ahmet AKŞİT 
+**Ahmet AKŞİT** 
 <br/>
-Yazılım
+_Bilgisayar Yazılımı_
